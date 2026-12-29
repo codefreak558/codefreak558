@@ -57,7 +57,7 @@
   
  ✌️ &emsp; Enjoy to do programming and sharing knowledge <br/><br/>
  ❤️ &emsp; Love to writing code and learning new features<br/><br/>
- 📧 &emsp; Reach me anytime: codefreak@darkblue.co.za<br/><br/>
+ 📧 &emsp; Reach me anytime: contact@codefreak.dev<br/><br/>
  💬 &emsp; Ask me about anything [here](https://github.com/codefreak558/codefreak558/issues)
 
 </p>
@@ -68,8 +68,8 @@
 
 ## Computer Specs
 
-![GPU](https://img.shields.io/badge/NVIDIA-GTX1650-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
-![CPU](https://img.shields.io/badge/Intel-Core_i5_10th-0071C5?style=for-the-badge&logo=intel&logoColor=white)
+![GPU](https://img.shields.io/badge/AMD-RX580-FF0000?style=for-the-badge&logo=amd&logoColor=white)
+![CPU](https://img.shields.io/badge/Intel-Core_i5_14th-0071C5?style=for-the-badge&logo=intel&logoColor=white)
 ![OS](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 
 ## Use To Code
@@ -85,11 +85,6 @@
 ![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
 ![VSCode](https://img.shields.io/badge/Visual_Studio-0078d7?style=for-the-badge&logo=visual%20studio&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-## Top Projects
-
-[![Readme Page](https://github-readme-stats.vercel.app/api/pin/?username=codefreak558&repo=codefreak558&theme=radical)](https://github.com/codefreak558/codefreak558)
-[![Homelab Docs](https://github-readme-stats.vercel.app/api/pin/?username=codefreak558&repo=codefreak558.github.io&theme=radical)](https://github.com/codefreak558/codefreak558.github.io)
 
 <p align="left">
   <a href="https://github.com/codefreak558?tab=repositories" target="_blank"><img alt="All Repositories" title="All Repositories" src="https://img.shields.io/badge/-All%20Repos-2962FF?style=for-the-badge&logo=koding&logoColor=white"/></a>
@@ -110,9 +105,3 @@
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=codefreak558&theme=radical" alt="Aidan's's GitHub Contribution"/>
   </a>
 </p>
-
-<a> 
-    <a href="https://github.com/codefreak558"><img alt="Aidan's's Github Stats" src="https://denvercoder1-github-readme-stats.vercel.app/api?username=codefreak558&show_icons=true&count_private=true&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" height="192px" width="49.5%"/></a>
-  <a href="https://github.com/codefreak558"><img alt="Aidan's's Top Languages" src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=codefreak558&langs_count=8&layout=compact&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" height="192px" width="49.5%"/></a>
-  <br/>
-</a>
